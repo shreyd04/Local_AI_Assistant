@@ -647,11 +647,9 @@ The repository shows several real trade-offs without claiming a universal winner
 The repository is honest about the constraints of the project:
 
 - local hardware limits strongly affect latency, memory, and throughput
-- automated LLM-based evaluation is not human ground truth
 - benchmark datasets are limited
 - benchmark numbers are runtime- and hardware-dependent
 - structure validation can fail on some prompts
-- some scripts use the same local LLM as both subject and judge, which introduces evaluation bias
 - memory measurement is process-based and is sensitive to OS behavior
 
 ## 19. Future Improvements
@@ -661,7 +659,6 @@ These are clearly labeled as future work and are not presented as existing featu
 - more robust model discovery
 - configurable generation limits
 - larger benchmark suites
-- human evaluation
 - additional hardware tests
 - richer observability
 - persistent chat history
